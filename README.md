@@ -1,6 +1,6 @@
 # DAER-SEM | When can a microscope stop?
 
-[Two-minute presentation](https://dylanhanks.github.io/SEM-Know-when-to-stop/video.html) · [Two-page summary](https://dylanhanks.github.io/SEM-Know-when-to-stop/report.pdf) · [Complete runnable project with data and results](https://github.com/DylanHanks/SEM-Know-when-to-stop/releases/latest/download/DAER_SEM_final.zip)
+[Two-minute presentation](https://dylanhanks.github.io/SEM-Know-when-to-stop/video.html) · [Two-page summary](https://dylanhanks.github.io/SEM-Know-when-to-stop/report.pdf) · [Complete runnable project with data and results](https://dylanhanks.github.io/SEM-Know-when-to-stop/code.html)
 
 For reproduction, download and extract the complete project ZIP above. The repository root provides the source for browsing.
 
